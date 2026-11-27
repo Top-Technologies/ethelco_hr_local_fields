@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_payroll_report_view_list_ethelco" model="ir.ui.view">
+        <field name="name">hr.payroll.report.view.list.ethelco</field>
+        <field name="model">hr.payroll.report</field>
+        <field name="inherit_id" ref="hr_payroll.hr_payroll_report_view_tree"/>
+        <field name="arch" type="xml">
+            <field name="employee_id" position="after">
+                <field name="ethelco_tin" optional="show"
+                          groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <field name="ethelco_pension_id" optional="show"
+                          groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="payroll_report_view_search_ethelco" model="ir.ui.view">
+        <field name="name">payroll.report.search.ethelco</field>
+        <field name="model">hr.payroll.report</field>
+        <field name="inherit_id" ref="hr_payroll.payroll_report_view_search"/>
+        <field name="arch" type="xml">
+            <field name="employee_id" position="after">
+                <field name="ethelco_tin" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <field name="ethelco_pension_id" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+            </field>
+        </field>
+    </record>
+</odoo>

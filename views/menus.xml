@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_ethelco_incomplete_statutory_data"
+              name="Incomplete Statutory Data"
+              parent="hr.hr_menu_hr_reports"
+              action="action_ethelco_incomplete_statutory_data"
+              groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"
+              sequence="90"/>
+</odoo>

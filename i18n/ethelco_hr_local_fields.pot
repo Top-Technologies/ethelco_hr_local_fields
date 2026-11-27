@@ -1,0 +1,167 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ethelco_hr_local_fields
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-27 00:00+0000\n"
+"PO-Revision-Date: 2026-03-27 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_tin
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_payslip__ethelco_tin
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_payroll_report__ethelco_tin
+msgid "TIN"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_pension_applicable
+msgid "Pension Applicable"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_pension_id
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_payslip__ethelco_pension_id
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_payroll_report__ethelco_pension_id
+msgid "Pension ID"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_national_id
+msgid "National ID (Fayda/FAN)"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_kebele_id
+msgid "Kebele ID"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_tax_exempt
+msgid "Tax Exempt"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.model.fields,field_description:ethelco_hr_local_fields.field_hr_employee__ethelco_pension_start_date
+msgid "Pension Start Date"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model_terms:ir.ui.view,arch_db:ethelco_hr_local_fields.view_employee_form_ethelco_local_fields
+msgid "Statutory / Local IDs"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model_terms:ir.ui.view,arch_db:ethelco_hr_local_fields.view_employee_filter_ethelco_local_fields
+msgid "Missing TIN"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model_terms:ir.ui.view,arch_db:ethelco_hr_local_fields.view_employee_filter_ethelco_local_fields
+msgid "Missing pension ID"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model_terms:ir.ui.view,arch_db:ethelco_hr_local_fields.view_employee_filter_ethelco_local_fields
+msgid "Pension applicable"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#: model:ir.actions.server,name:ethelco_hr_local_fields.action_ethelco_incomplete_statutory_data
+#: model:ir.ui.menu,name:ethelco_hr_local_fields.menu_ethelco_incomplete_statutory_data
+msgid "Incomplete Statutory Data"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid "Employees with Incomplete Statutory Data"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid ""
+"TIN must be exactly 10 digits (no letters or symbols). Got '%(tin)s' for "
+"employee %(name)s."
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid ""
+"TIN %(tin)s is already assigned to employee %(name)s (including archived "
+"employees)."
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid ""
+"Pension ID %(pension_id)s is already assigned to employee %(name)s "
+"(including archived employees)."
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid ""
+"Pension ID is required when Pension Applicable is enabled for employee "
+"%(name)s."
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid "The TIN must be unique across all employees."
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_employee.py:0
+msgid "The Pension ID must be unique across all employees."
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_payroll_payment_report_wizard.py:0
+msgid "Report Date"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_payroll_payment_report_wizard.py:0
+msgid "Payslip Period"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_payroll_payment_report_wizard.py:0
+msgid "Employee name"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_payroll_payment_report_wizard.py:0
+msgid "Employee address"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_payroll_payment_report_wizard.py:0
+msgid "Bank account"
+msgstr ""
+
+#. module: ethelco_hr_local_fields
+#. odoo-python
+#: code:addons/ethelco_hr_local_fields/models/hr_payroll_payment_report_wizard.py:0
+msgid "Amount to pay"
+msgstr ""

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_employee_form_ethelco_local_fields" model="ir.ui.view">
+        <field name="name">hr.employee.form.ethelco.local.fields</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <page name="personal_information" position="inside">
+                <group string="Statutory / Local IDs"
+                       name="ethelco_statutory_local_ids"
+                       groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user">
+                    <group>
+                        <field name="ethelco_tin" placeholder="10 digits"/>
+                        <field name="ethelco_national_id" placeholder="Fayda / FAN"/>
+                        <field name="ethelco_kebele_id"/>
+                        <field name="ethelco_tax_exempt"/>
+                    </group>
+                    <group>
+                        <field name="ethelco_pension_applicable"/>
+                        <field name="ethelco_pension_id"
+                                 required="ethelco_pension_applicable"
+                                 invisible="not ethelco_pension_applicable"/>
+                        <field name="ethelco_pension_start_date"
+                                 invisible="not ethelco_pension_applicable"/>
+                    </group>
+                </group>
+            </page>
+        </field>
+    </record>
+
+    <record id="view_employee_filter_ethelco_local_fields" model="ir.ui.view">
+        <field name="name">hr.employee.search.ethelco.local.fields</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_filter"/>
+        <field name="arch" type="xml">
+            <filter name="inactive" position="before">
+                <separator/>
+                <filter string="Missing TIN"
+                        name="ethelco_missing_tin"
+                        domain="[('ethelco_tin', '=', False)]"
+                        groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <filter string="Missing pension ID"
+                        name="ethelco_missing_pension_id"
+                        domain="[('ethelco_pension_applicable', '=', True), ('ethelco_pension_id', '=', False)]"
+                        groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <filter string="Pension applicable"
+                        name="ethelco_pension_applicable"
+                        domain="[('ethelco_pension_applicable', '=', True)]"
+                        groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <separator/>
+            </filter>
+            <field name="private_car_plate" position="after">
+                <field name="ethelco_tin" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <field name="ethelco_pension_id" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+                <field name="ethelco_national_id" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Explicit list view for the incomplete statutory report (not directory/kanban). -->
+    <record id="view_employee_list_ethelco_statutory" model="ir.ui.view">
+        <field name="name">hr.employee.list.ethelco.statutory</field>
+        <field name="model">hr.employee</field>
+        <field name="arch" type="xml">
+            <list string="Employees — Statutory Data" create="0">
+                <field name="name"/>
+                <field name="department_id" optional="show"/>
+                <field name="job_id" optional="hide"/>
+                <field name="ethelco_tin"/>
+                <field name="ethelco_pension_applicable"/>
+                <field name="ethelco_pension_id"/>
+                <field name="ethelco_national_id" optional="show"/>
+                <field name="ethelco_kebele_id" optional="hide"/>
+                <field name="ethelco_tax_exempt" optional="hide"/>
+                <field name="ethelco_pension_start_date" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+</odoo>
