@@ -49,7 +49,7 @@
                         groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
                 <separator/>
             </filter>
-            <field name="private_car_plate" position="after">
+            <field name="name" position="after">
                 <field name="ethelco_tin" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
                 <field name="ethelco_pension_id" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
                 <field name="ethelco_national_id" groups="hr.group_hr_user,hr_payroll.group_hr_payroll_user"/>
